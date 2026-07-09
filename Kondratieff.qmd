@@ -1,0 +1,242 @@
+---
+title: "Ondas de Kondratieff"
+subtitle: "Ventajas comparativas, competitividad e Industria 4.0"
+author: "Dr. Ing. Ricardo R. Palma"
+date: last-modified
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: slide
+    incremental: false
+    logo: ""
+    footer: "Ondas de Kondratieff"
+    chalkboard: true
+    smaller: true
+---
+
+## Teoría de las ventajas comparativas
+
+::::: columns
+::: {.column width="55%"}
+> «Los países deberían especializarse en lo que sean más eficientes y luego intercambiar esos productos, pues en ese caso se beneficiarán ambos países.»
+>
+> — David Ricardo, *Principios de economía política*, 1817
+
+-   Ambos países se benefician gracias al comercio internacional
+-   Ningún país es tan ineficiente como para quedar fuera del mercado
+-   Todos se benefician de la especialización en un producto o materia prima
+-   El comercio debe ser libre, sin barreras ni aranceles
+
+**David Ricardo**, economista (1772–1823)
+:::
+
+::: {.column width="45%"}
+![](images/slide01_img1.png)
+:::
+:::::
+
+------------------------------------------------------------------------
+
+## La ventaja competitiva de las naciones
+
+::::: columns
+::: {.column width="60%"}
+-   Michael Porter propone que la competitividad de una nación no depende solo de sus ventajas comparativas naturales
+-   Introduce el concepto de **ventaja competitiva**: productividad e innovación como motores del desarrollo
+-   Sienta las bases para analizar cómo los países compiten en la economía global
+:::
+
+::: {.column width="40%"}
+![Michael Porter — *La ventaja competitiva de las naciones*](images/slide02_img1.png)
+:::
+:::::
+
+# Argentina {background-color="#1f3864"}
+
+## ¿Qué está pasando en Argentina?
+
+### La oferta monetaria
+
+::::: columns
+::: {.column width="50%"}
+**M1**
+
+-   Depósitos a la vista
+-   Efectivo
+
+**M2**
+
+-   Todos los conceptos incluidos en M1
+-   Ampliación de agregados monetarios
+
+**M3**
+
+-   Depósitos a muy largo plazo
+-   Bonos soberanos
+-   Jubilaciones y pensiones
+:::
+
+::: {.column width="50%"}
+![](images/slide03_img1.png)
+:::
+:::::
+
+## ¿Qué respuestas tenemos?
+
+Objetivos de Desarrollo Sostenible (ODS) — algunos ejemplos:
+
+-   Agua limpia y saneamiento
+-   Trabajo decente y crecimiento económico
+-   Paz, justicia e instituciones sólidas
+-   Alianzas para lograr los objetivos
+
+![Objetivos de Desarrollo Sostenible](images/slide04_img1.png){fig-align="center" height="350"}
+
+## Indicadores clave
+
+::::: columns
+::: {.column width="55%"}
+-   Fuerte correlación entre PBI y Electricidad
+-   Se ha visto una mejora en la eficiencia energética
+-   En el 2030 el mundo duplicará la población
+-   Comienza el envejecimiento de la población
+-   **¿Estamos haciendo los deberes?**
+
+*United Nations Industrial Development Organization (UNIDO) — International Business*
+:::
+
+::: {.column width="45%"}
+![](images/slide05_img1.png)
+
+![](images/slide05_img2.png)
+:::
+:::::
+
+## Electricidad y crecimiento del PBI
+
+Crecimiento porcentual (CAGR a 3 años) — Historia y proyecciones 1950–2040
+
+![Promedio 2011–2040: 2.4%](images/slide13_img1.png){fig-align="center" height="480"}
+
+## Evolución histórica (1775–2025)
+
+Índices Público / Privado / IPC
+
+![](images/slide06_img1.png){fig-align="center" height="780"}
+
+## Ciclos Kondratieff y mercados
+
+Público · Privado · PPI · Kondratieff · Stock Price · Oro (Homestake)
+
+![](images/slide07_img1.png){fig-align="center" height="480"}
+
+## Público, Privado, IPC, Bolsa y Oro
+
+![](images/slide08_img1.png){fig-align="center" height="780"}
+
+## Las 5 ondas de Kondratieff
+
+:::::::: columns
+::: {.column width="20%"}
+**1ª onda**
+
+Telar
+
+Biomasa
+:::
+
+::: {.column width="20%"}
+**2ª onda**
+
+Ferrocarril
+
+Acero / Carbón
+:::
+
+::: {.column width="20%"}
+**3ª onda**
+
+Automóvil
+
+Electricidad / Petróleo
+:::
+
+::: {.column width="20%"}
+**4ª onda**
+
+Cine / TV / Satélites
+
+Electrónica / Nuclear
+:::
+
+::: {.column width="20%"}
+**5ª onda**
+
+Industry 4.0 / Smart City / CO2
+
+Solar / Eólica ?
+:::
+::::::::
+
+![Ciclos de Kondratieff, 1775–2025](images/slide09B_img1.png){fig-align="center" width="780"}
+
+## Respondiendo inteligentemente
+
+**Industrial Engineering in the Industry 4.0 Era**
+
+::::: columns
+::: {.column width="50%"}
+-   Strategy and Intra-preneurship
+-   Operations Research, Modelling and Simulation
+-   Logistics, Production and Information Systems
+-   Quality and Innovation Management
+-   Product Management
+-   Sustainability and Ecoefficiency
+-   Industrial Marketing and Consumer Behavior
+:::
+
+::: {.column width="50%"}
+-   Knowledge and Project Management
+-   Risk Management
+-   Service Systems
+-   Healthcare Management
+-   Human Factors and Ergonomics
+-   Emergencies and Disaster Management
+-   Non Formal Education
+:::
+:::::
+
+## Industria 4.0
+
+![](images/slide11_img1.png){fig-align="center" height="500"}
+
+## Industria 5.0
+
+![](images/Industria_50.png)
+
+## Proveedores de tecnología
+
+Panorama de proveedores en la nube para manufactura (*Cloud Manufacturing Technology Provider Landscape*)
+
+![](images/slide12_img1.png){fig-align="center" height="480"}
+
+::: notes
+Link a la fuente original del landscape de proveedores tecnológicos.
+:::
+
+## ¿Qué puede hacer la academia?
+
+| Pimer Meet | Segundo Meet | Tercer Meet |
+|----|----|----|
+| ![](images/book1-01.jpg) | ![](images/book2-01.jpeg) | ![](images/book1-01-01-01.jpg) |
+
+-   Lo Que tratamos de enseñar
+
+-   Lo que realmente conviene a nuestra región
+
+-   Estándares de Acreditación de 3ra Generación
+
+## ¡Gracias! {background-color="#1f3864"}
+
+### Final de la parte 1°

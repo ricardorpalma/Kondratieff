@@ -1,0 +1,2 @@
+# Kondratieff
+ Ciclos Condratieff
